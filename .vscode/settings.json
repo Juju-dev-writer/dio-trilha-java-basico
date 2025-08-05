@@ -1,0 +1,9 @@
+{
+    "code-runner.runInTerminal": false,
+    "code-runner.showExecutionMessage": false,
+    "code-runner.respectShebang": true,
+    "debug.terminal.clearBeforeReusing": true,
+    "terminal.integrated.automationProfile.windows": {
+        "color": null
+    }
+}
